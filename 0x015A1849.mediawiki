@@ -1,0 +1,124 @@
+This is a [[RCOL]] chunk for Body Geometry.
+=Format=
+ DWORD 'GEOM'
+ DWORD Version			// 5
+ DWORD tgi offset		
+ DWORD tgi size			
+ DWORD EmbeddedID		// if no embedded material, will be 0
+                                 // otherwise, if the "morphskin" or "morphskincloth" shaders are used in the material, it will be the FNV32 hash of "SimSkin",
+                                 // and if the "morpheye" shader is used, it will be the FNV32 hash of "SimEyes"
+ --if (EmbeddedID != 0):
+ 	DWORD ChunkSize
+ 	--insert MTNF chunk	// follows the same format of MTNF from [[0x01D0E75D]], starting at the 'MTNF' tag
+ 
+ DWORD mergeGroup
+ DWORD sortOrder                 // often zero
+ 
+ DWORD NumVerts			// Number of vertices
+ DWORD FCount			// Number of vertex elements
+ --repetition FCount:
+ 	--insert Vertex Format	// Vertex_Format|see below
+ --repetition NumVerts:
+ 	--insert Vertex Data	// Vertex_Data|see below
+ 
+ DWORD ItemCount                 // will usually be 1 (hardcoded in pipeline exporter), but sometimes other numbers
+ --repetition ItemCount:
+ 	BYTE BytesPerFacePoint
+ 
+ DWORD NumFacePoints
+ --repetition NumFacePoints:
+ 	BYTE[BytesPerFacePoint]	// Given that ItemCount is 1, BytesPerFacePoint is 2, this is a list of WORDs
+ 				// Each set of three forms a face.
+ 
+ DWORD index 			// 
+ 
+ DWORD count1
+ --repetition count1:
+ 	DWORD bonehasharray	// 32-bit hash of used bone names.
+ 
+ --insert TGI Block List	// 
+==Vertex Format==
+ DWORD DataType
+ DWORD SubType
+ BYTE BytesPerElement
+
+===DataType===
+{| class="wikitable" border="1"
+|-
+|1 ||Position ||(3 float == 12 bytes)
+|-
+|2 ||Normal ||(3 float == 12 bytes)
+|-
+|3 ||UV ||(2 float == 8 bytes)
+|-
+|4 ||Bone Assignment ||(4 bytes)
+|-
+|5 ||Weights ||(4 float == 16 bytes)
+|-
+|6 ||Tangent Normal ||(3 float == 12 bytes)
+|-
+|7 ||TagVal ||(4 packed bytes) -- colour channel data
+|-
+|10 ||VertexID ||(dword == 4 bytes)
+|-
+|}
+
+===SubType===
+{| class="wikitable" border="1"
+|-
+|1 ||floats
+|-
+|2 ||bytes
+|-
+|3 ||color
+|-
+|4 ||dword
+|-
+|}
+You calculate the offset of each element from the sum of the previous BytesPerElement
+
+==Vertex Data==
+<!--Data for the known Vertex Formats follows.
+===Format 3===
+ float	PositionDelta[3]
+ float	NormalDelta[3]
+ long	VertID
+[28 bytes per vertex]
+
+===Format 6===
+ float	Position[3]		// XYZ, Y is UP
+ float	Normal[3]
+ float	UV[2]
+ uchar	Bone Assignments[4]	// a packed byte array, parsed lo order to high order
+ float	Weights[4]		// first weight is lowest order byte of assignments, 0.0 (0L) weights are unassigned slots
+ float	Tangent Normal[3]
+[64 bytes per vertex]
+
+===Format 7 (68 bytes per vertex)===
+ float	Position[3]		// XYZ, Y is UP
+ float	Normal[3]
+ float	UV[2]
+ uchar	Bone Assignments[4]	// packed byte array
+ float	Weights[4]
+ long	VertID
+ float	Tangent Normal[3]
+[68 bytes per vertex]
+
+===Format 7 (72 bytes per vertex)===
+ float	Position[3]		// XYZ, Y is UP
+ float	Normal[3]
+ float	UV[2]
+ long	Tagval			// color channel bytes
+ uchar	Bone Assignments[4]	// a packed byte array
+ float	Weights[4]
+ long	VertID
+ float	Tangent Normal[3]
+[72 bytes per vertex]-->
+
+===Reading Vertex Data Blocks===
+
+For each vertex, you need to loop through the VertexFormat as defined, and read the information in order.
+
+The order can be completely arbitary, and varied in size.
+
+Note that basically we just look through the VertexFormat, and read the data in order.  There is no fixed "vertex format" version, it's all controlled via the vertexformat data.
