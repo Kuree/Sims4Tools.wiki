@@ -63,7 +63,7 @@
 |-
 | [[0x5B282D45|0x5B282D45]] || PNG || png|| Thumbnails
 |-
-| [[0x62ECC59A|0x62ECC59A]] ||  ||  || Starts with 'GFX'.  Looks like icons? (CasIconProfileFaceLeft)
+| [[0x62ECC59A|0x62ECC59A]] || _GFX || gfx || GFX Files
 |-
 | [[0x6B20C4F3|0x6B20C4F3]] ||  ||  || Looks like animations?
 |-
@@ -89,7 +89,7 @@
 |-
 | [[0xBA856C78|0xBA856C78]] || _IMG || dds || DDS DXT5 RLE
 |-
-| [[0xBDD82221|0xBDD82221]] ||  ||  || Magic is 'AUEV'
+| [[0xBDD82221|0xBDD82221]] || AUEV || auev || String table of UI references
 |-
 | [[0xC0DB5AE7|0xC0DB5AE7]] ||  ||  || I am sure this is some type of VPXY but not as we know it - Inge
 |-
