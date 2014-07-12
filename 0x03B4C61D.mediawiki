@@ -34,23 +34,23 @@ This is an [[RCOL|RCOL]] chunk.
 |-
 | 0x00000002 ||Directional (unused)
 |-
-| 0x00000003 ||[[#Point|Point]]
+| 0x00000003 ||Point
 |-
-| 0x00000004 ||[[#Spot|Spot]]
+| 0x00000004 ||Spot
 |-
-| 0x00000005 ||[[#LampShade|LampShade]]
+| 0x00000005 ||LampShade
 |-
-| 0x00000006 ||[[#TubeLight|TubeLight]]
+| 0x00000006 ||TubeLight
 |-
-| 0x00000007 ||[[#SquareAreaLight|SquareWindow]]
+| 0x00000007 ||Square Window
 |-
-| 0x00000008 ||[[#DiscAreaLight|CircularWindow]]
+| 0x00000008 ||CircularWindow
 |-
-| 0x00000009 ||[[#SquareAreaLight|SquareAreaLight]]
+| 0x00000009 ||SquareAreaLight
 |-
-| 0x0000000A ||[[#DiscAreaLight|DiscAreaLight]]
+| 0x0000000A ||DiscAreaLight
 |-
-| 0x0000000B ||[[#WorldLight|WorldLight]]
+| 0x0000000B ||WorldLight
 |}
 ===Light Type-dependent data===
 ====Point====
