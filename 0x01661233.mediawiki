@@ -3,7 +3,7 @@ This is a [[RCOL]] chunk. The .model files that it is found in are essentially o
 <pre>
  DWORD		// 'MODL'
  DWORD version	// 256 or 258 seen
- DWORD count	// of MLOD references, see below
+ DWORD count	// of MLOD references (see below)
  FLOAT[3]	// Min X/Y/Z for entire object
  FLOAT[3]	// Max X/Y/Z for entire object
  
