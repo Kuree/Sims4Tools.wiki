@@ -1,0 +1,59 @@
+==Overview==
+This is a [[RCOL]] chunk. The .model files that it is found in are essentially object mesh files, with this chunk included. A few meshes have two MODL chunks, purpose unknown.
+<pre>
+ DWORD		// 'MODL'
+ DWORD version	// 256 or 258 seen
+ DWORD count	// of MLOD references, see below
+ FLOAT[3]	// Min X/Y/Z for entire object
+ FLOAT[3]	// Max X/Y/Z for entire object
+ 
+ --if 'version' >=258
+ 	// these extra boundingboxes have been seen on City Hall and School community objects 
+
+ 	DWORD NumExtraBoundingBoxes
+ 	--repeat NumExtraBoundingBoxes
+ 		FLOAT[3] Min X/Y/Z
+ 		FLOAT[3] Max X/Y/Z
+ 
+ 	DWORD FadeType
+ 	FLOAT CustomFadeDistance
+ 
+ //MLOD References:
+ --repeat 'count':
+ 	DWORD LODModel // [[Sims 3:RCOL#References|RCOL Reference]] of a [[Sims_3:0x01D10F34|MLOD]]
+ 	DWORD [[#LOD_Info_Flags|LODInfoFlags]]
+ 	DWORD [[#LOD_ID|LOD ID]]// 
+ 	DWORD MinZValue		// defaults to min float32
+ 	DWORD MaxZValue		// defaults to max float32
+</pre>
+
+===LOD ID===
+{| class="wikitable" border="1" ! colspan="3" 
+|-
+!Id
+!Description
+|-
+|0x00000000 || HighDetail
+|-
+|0x00000001 || MediumDetail
+|-
+|0x00000002 || LowDetail
+|-
+|0x00010000 || HighDetailShadow 
+|-
+|0x00010001 || MediumDetailShadow
+|-
+|0x00010002 || LowDetailShadow
+|-
+|}
+===LOD Info Flags===
+{| class="wikitable" border="1" ! colspan="3" 
+|-
+!Flag
+!Type
+|-
+|0x00000001 || Portal 
+|-
+|0x00000002 || Door 
+|-
+|}
