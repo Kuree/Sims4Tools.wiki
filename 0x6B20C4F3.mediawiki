@@ -39,18 +39,44 @@ For the single actor names, the name hash derives directly from the name when "x
 
 ==Format==
 ===Main Header===
-Offsets in the main header are all based off the location of the offset value.  So an offset at byte 4 would point to 4 + offset.
- DWORD - TID
- DWORD offset // Offset of a linked clip - purpose unknown, always 0
- DWORD size of _S3Clip_ Section
- DWORD clipoffset // offset to _S3Clip_ section
- DWORD slotoffset // Offset to actor/slot pair table
- DWORD actoroffset // Offset to clip actor name (Null terminated string, padded to the nearest DWORD with 0x7e)
- DWORD eventoffset // Offset to clip event section
- DWORD // 0 or 2
- DWORD // all have been 1
- DWORD endoffset // Offset to 16 bytes of unknown data (See Note 1 below)
- 16 BYTES // blank
+ DWORD 
+ FLOAT 
+ FLOAT 
+ FLOAT 
+ FLOAT 
+ FLOAT 
+ FLOAT 
+ FLOAT 
+ FLOAT 
+ FLOAT 
+ FLOAT
+ DWORD //always the FNV32 hash seed
+ DWORD //always the FNV32 hash seed
+ DWORD //always the FNV32 hash seed
+ DWORD len1
+ CHAR[len1]
+ 
+ DWORD len2
+ CHAR[len2] 
+ DWORD len3
+ --repeat(len3)
+      DWORD len4
+      CHAR[len4]
+ DWORD IKTargetCount
+ DWORD IKChainCount
+ --repeat(IKTargetCount)
+     DWORD ActorNameLen
+     CHAR[ActorNameLen]
+     DWORD BoneNameLen
+     CHAR[BoneNameLen] BoneName
+     DWORD IKChainIndex
+     DWORD IKChainTargetSequence
+ --repeat until ID is invalid?
+     DWORD ClipEventID
+     DWORD ClipEventLength
+     --Data depends on ClipID.  See Below.
+
+
 
 ==Clip Header==
 Frame data is format dependent.  If the time code override is used, it is at the start of the frame data chunk, with the first joint movement rule starting right after it.
