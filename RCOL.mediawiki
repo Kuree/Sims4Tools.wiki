@@ -61,8 +61,6 @@ These are the possible resource types, they are named by their first chunk.
 |-
 | [[0x02019972|0x02019972]] || MTST || Material Sets
 |-
-| [[0x02D5DF13|0x02D5DF13]] || S_SM || Jazz State Machine
-|-
 | [[0x033260E3|0x033260E3]] || TkMk || Track Mask
 |-
 | [[0x0355E0A6|0x0355E0A6]] ||BOND || Slot Adjusts
@@ -105,38 +103,5 @@ Possible chunks embedded in MODL and MLOD resources.
 | [[0x01D10F34|0x01D10F34]] || MLOD || Object Geometry LODs
 |-
 | [[0x02019972|0x02019972]] || MTST || Material Sets
-|-
-|}
-
-===Jazz Chunks===
-Possible chunks embedded in jazz S_SM resources
-{| class="wikitable sortable" border="1"
-! Type ID!! Name!! Description
-|-
-| [[0x02D5DF13#S_SM_-_State_Machine_Definition|0x02D5DF13]] || S_SM || State Machine
-|-
-| [[0x02D5DF13#S_St_-_State_Definition|0x02EEDAFE]] ||S_St || State
-|-
-| [[0x02D5DF13#S_DG_-_Decision_Graph|0x02EEDB18]] || S_DG || Decision Graph
-|-
-| [[0x02D5DF13#S_AD_-_Actor_Definition|0x02EEDB2F]] ||S_AD || Actor Definition
-|-
-| [[0x02D5DF13#S_PD_-_Parameter_Definition|0x02EEDB46]] ||S_PD || Parameter Definition
-|-
-| [[0x02D5DF13#Play_-_Play_Animation_Node|0x02EEDB5F]] ||Play || Play Animation Node
-|-
-| [[0x02D5DF13#Rand_-_Random_Node|0x02EEDB70]] ||Rand || Random Node
-|-
-| [[0x02D5DF13#SoPn_-_Select_on_Parameter_Node|0x02EEDB92]] ||SoPn || Select on Parameter Node
-|-
-| [[0x02EEDBA5|0x02EEDBA5]] || SoDn || Select on Destination Node (Unused)
-|-
-| [[0x02D5DF13#SNSN_-_Next_State_Node|0x02EEEBDC]] ||SNSN || Next State Node
-|-
-| [[0x02D5DF13#Prop_-_Create_Prop_Node|0x02EEEBDD]] || Prop || Create Prop Node
-|-
-| [[0x02D5DF13#AcOp_-_Actor_Operation_Node|0x02EEEBDE]] || AcOp || Actor Operation Node
-|-
-| [[0x02D5DF13#Stop_-_Stop_Animation_Node|0x0344D438]] || Stop || Stop Animation Node
 |-
 |}
