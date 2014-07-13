@@ -65,7 +65,7 @@
 |-
 | [[0x62ECC59A|0x62ECC59A]] || _GFX || gfx || GFX Files
 |-
-| [[0x6B20C4F3|0x6B20C4F3]] || CLIP ||  || Animations
+| [[0x6B20C4F3|0x6B20C4F3]] || CLIP || animation || Animations
 |-
 | [[0x71BDB8A2|0x71BDB8A2]] ||  ||  ||
 |-
