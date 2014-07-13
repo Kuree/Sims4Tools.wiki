@@ -1,6 +1,3 @@
-==Overview==
-Format used by various resources in the Scenegraph. 
-
 ==Format==
  DWORD - Version
  DWORD - Count of Internal Public Chunks
