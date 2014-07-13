@@ -74,11 +74,13 @@ For the single actor names, the name hash derives directly from the name when "x
  --repeat until ID is invalid?
      DWORD ClipEventID
      DWORD ClipEventLength
-     --Data depends on ClipID.  See Below.
+     --Data depends on ClipEventID.  See Below.
+ DWORD ClipDataSize
+ --insert S3Clip section
 
 
 
-==Clip Header==
+==S3Clip Section==
 Frame data is format dependent.  If the time code override is used, it is at the start of the frame data chunk, with the first joint movement rule starting right after it.
  QWORD _S3Clip_ // Integer value, not a string, so swapped for byte order on little endian
  DWORD version // 2
@@ -157,8 +159,72 @@ Framework requires +90 degree rotation
 | Unknown (Added with Pets)
 |}
 
-==Actor/Slot Table==
-
-
 ==Clip Events== 
+===Event Header===
+Events start with this structure and have event type dependent data that follows
+{| class="wikitable" border="1"
+! Type 
+! Description
+|-
+| DWORD || &nbsp;
+|-
+| DWORD || &nbsp;
+|-
+| FLOAT || &nbsp;
+|-
+|}
 
+===Event Type Data===
+===Type 3===
+{| class="wikitable" border="1"
+! Type
+! Name
+! Description
+|-
+| STRING || SoundName || 0x80 characters
+|- 
+|}
+
+===Type 5===
+{| class="wikitable" border="1"
+! Type
+! Name
+! Description
+|-
+| STRING || SlotName || 0x80 characters
+|- 
+| DWORD || ActorNameHash || FNV32 hash
+|-
+| DWORD || BoneNameHash || FNV32 hash
+|-
+| BYTE[16] || &nbsp; || zero in all samples
+|- 
+| STRING || EffectName || 0x80 characters
+|-
+|}
+
+
+
+===Type 14===
+{| class="wikitable" border="1"
+! Type
+! Name
+! Description
+|-
+| STRING || &nbsp; || 0x80 characters
+|- 
+| DWORD || Actor1NameHash || FNV32 hash
+|-
+| DWORD || Actor2NameHash || FNV32 hash
+|-
+|}
+
+===Type 19===
+{| class="wikitable" border="1"
+! Type
+! Name
+! Description
+|-
+| FLOAT || &nbsp; || &nbsp;
+|-
+|}
