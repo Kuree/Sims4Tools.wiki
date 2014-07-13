@@ -19,7 +19,7 @@
 |-
 | [[0x025ED6F4|0x025ED6F4]] || SIMO || xml || Sim outfit
 |-
-| [[0x02D5DF13|0x02D5DF13]] || JAZZ || jazz || Animation sequences
+| [[0x02D5DF13|0x02D5DF13]] || JAZZ || xml || Swing resource
 |-
 | [[0x0333406C|0x0333406C]] || XML || xml || Font configuration
 |-
