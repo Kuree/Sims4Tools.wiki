@@ -54,8 +54,7 @@ For the single actor names, the name hash derives directly from the name when "x
  DWORD //always the FNV32 hash seed
  DWORD //always the FNV32 hash seed
  DWORD len1
- CHAR[len1]
- 
+ CHAR[len1] 
  DWORD len2
  CHAR[len2] 
  DWORD len3
