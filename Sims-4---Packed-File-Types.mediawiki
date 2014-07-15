@@ -3,7 +3,7 @@
 |-
 ! Type ID !! Abbr !! File type !! class="unsortable" | Comments
 |-
-| [[0x00B2D882|0x00B2D882]] || _IMG || dds || DDS Image
+| [[0x00B2D882|0x00B2D882]] || _IMG || dds || DDS Image (DST5,  DST1, ATI2, standard)
 |-
 | [[0x010FAF71|0x010FAF71]] || &nbsp; || &nbsp; || &nbsp;
 |-
