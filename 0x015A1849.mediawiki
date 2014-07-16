@@ -8,7 +8,7 @@
 __NOTOC__
 
 =Overview=
-This is a [[Sims 4:RCOL]] chunk for Body Geometry.
+This is a [[RCOL]] chunk for Body Geometry.
 =Format=
  DWORD 'GEOM'
  DWORD Version			// 0x05 or 0x0C
