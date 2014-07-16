@@ -1,4 +1,3 @@
-=Format=
 <pre>
 DWORD <a href="Sims-4---Packed-File-Types">Packed File Types</a>
 QWORD
@@ -7,5 +6,3 @@ DWORD
 
 </pre>
 
-=Test=
-Blah
