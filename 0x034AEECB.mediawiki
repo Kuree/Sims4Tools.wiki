@@ -7,6 +7,14 @@
   FLOAT sortPriority	// CAS sorts on this value, from largest to smallest
 
   // Unknown bytes
+  // Unknown Count
+  --Repeat
+    DWORD flag1?
+    DWORD flag2?
+    Byte  Count
+    --Repeat Count
+      Byte TGI index reference
+    Byte[] Unknown length
 
   // Resource reference table in I64GT format (not TGI64)
   BYTE count
