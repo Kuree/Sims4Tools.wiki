@@ -47,7 +47,7 @@
 |-
 | [[0x276CA4B9|0x276CA4B9]] || &nbsp; || &nbsp; || Fonts Symbols
 |-
-| [[0x2A8A5E22|0x2A8A5E22]] || &nbsp; || &nbsp;  || &nbsp;
+| [[0x2A8A5E22|0x2A8A5E22]] || &nbsp; || &nbsp;  || saved sim data?
 |-
 | [[0x2F7D0004|0x2F7D0004]] || PNG || png || Look like background blends
 |-
@@ -83,7 +83,7 @@
 |-
 | [[0xAC16FBEC|0xAC16FBEC]] || &nbsp; || &nbsp; || References several GEOM resources
 |-
-| [[0xB3C438F0|0xB3C438F0]] || &nbsp; || &nbsp; || &nbsp;
+| [[0xB3C438F0|0xB3C438F0]] || &nbsp; || &nbsp; || saved sim data?
 |-
 | [[0xB6C8B6A0|0xB6C8B6A0]] || _IMG || dds || DDS Image (overlays?)
 |-
