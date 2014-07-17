@@ -8,5 +8,5 @@
  --repetition ''count'':
  	DWORD id	// Unknown hash function
  	Byte unknown    // null?
-        WORD length     // string length
- 	unicodeLE[''len''] // strings are UTF8
+        WORD length     // Bytes to read for string
+ 	unicodeLE       // strings are UTF8
