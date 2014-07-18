@@ -1,4 +1,5 @@
-==Format==
+##0x220557DA - STBL
+<pre>
  DWORD			// 'STBL'
  BYTE			// version (5)
  BYTE[2]		// null
@@ -10,3 +11,4 @@
  	Byte unknown    // null?
         WORD length     // Bytes to read for string
  	unicodeLE       // strings are UTF8
+</pre>
