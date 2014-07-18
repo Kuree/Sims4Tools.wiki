@@ -1,4 +1,4 @@
-#oxAC16FBEC
+#0xAC16FBEC
 This unknown type, which could fill a similar role to TS3's FACE resource, holds references to several GEOMs.
 
 <pre>
