@@ -1,5 +1,7 @@
+#oxAC16FBEC
 This unknown type, which could fill a similar role to TS3's FACE resource, holds references to several GEOMs.
 
+<pre>
  DWORD * 5 Header type info
  QWORD IID of current resource
  DWORD TID of current resource
@@ -21,3 +23,4 @@ This unknown type, which could fill a similar role to TS3's FACE resource, holds
      QWORD IID of GEOM
      DWORD TID of GEOM
      DWORD GID of GEOM
+</pre>
