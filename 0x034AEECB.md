@@ -1,4 +1,4 @@
-##Format
+##0x034AEECB - CASP
 <pre>
   DWORD version	// 0x1a is current
   DWORD offset	// to resource reference table from end of header (ie offset + 8)
