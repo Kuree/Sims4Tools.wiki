@@ -1,7 +1,9 @@
 #0x8EAF13DE
 This is the format for the skeleton/rig of every object in the game.
 
-==Format==
+##Format
+
+<pre>
  DWORD Major Version? //3-4
  DWORD Minor Version? //1-2
  DWORD Bone Count
@@ -31,3 +33,4 @@ This is the format for the skeleton/rig of every object in the game.
              DWORD SlotInfo //bone index 
          DWORD SlotOffset //bone index 
          DWORD Root //bone index 
+</pre>
