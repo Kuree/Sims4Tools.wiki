@@ -1,7 +1,6 @@
-{{TS3AdvancedModdingHeader}}
 
 ==DBPF Packages==
-Sims 3 stores [[Sims 3:PackedFileTypes|multiple resource types]] in an archive format known by it's [http://en.wikipedia.org/wiki/Magic_number_%28programming%29 magic number] of &quot;DBPF&quot;.  On disk, these archives have one of a number of extensions:
+Sims 4 stores multiple resource types in an archive format known by it's [http://en.wikipedia.org/wiki/Magic_number_%28programming%29 magic number] of &quot;DBPF&quot;.  On disk, these archives have one of a number of extensions:
 {| class="wikitable" border="1"
 |-
 |*.package
@@ -73,18 +72,13 @@ Each DWORD in an actual index entry can either come from the header or from the 
 |-
 |7
 |Compressed(lo WORD) , Unknown2(hi WORD)
-|Compressed is 0x0000 or 0xFFFF
+|Compressed is 0x0000 or 0x5A42/0xFFFF
 |}
 (That's a total of 32 bytes per entry.)
 
-(Possibly confusingly, in my implementation, I actually store the index type along with the entries - keeps the data structure simpler..!)
-
 ==Chunk Compression==
-See [[Sims 3:DBPF/Compression]].
+See [[Compression]].
 
 
 ==Credits==
-Above documented by Peter Jones based on [[Spore:DBPF|Spore package format]]
-
-
-{{TS3AdvancedModdingHeader}}
+Above documented by Peter Jones, modified by Kuree for Sims 4
