@@ -107,7 +107,7 @@
 |-
 | [[0xE231B3D8|0xE231B3D8]] || XML || xml || ObjectModifiers
 |-
-| [[0xEA5118B0|0xEA5118B0]] || &nbsp; || &nbsp; || &nbsp;
+| [[0xEA5118B0|0xEA5118B0]] || _SWB || &nbsp; || Effect file
 |-
 | [[0xEAA32ADD|0xEAA32ADD]] || &nbsp; || &nbsp; || &nbsp;
 |-
