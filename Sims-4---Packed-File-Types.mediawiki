@@ -47,7 +47,7 @@
 |-
 | [[0x276CA4B9|0x276CA4B9]] || &nbsp; || &nbsp; || Fonts Symbols
 |-
-| [[0x2A8A5E22|0x2A8A5E22]] || &nbsp; || &nbsp;  || saved sim data?
+| [[0x2A8A5E22|0x2A8A5E22]] || &nbsp; || &nbsp;  || Still unknown
 |-
 | [[0x2F7D0004|0x2F7D0004]] || PNG || png || Look like background blends
 |-
