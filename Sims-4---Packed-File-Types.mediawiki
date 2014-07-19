@@ -109,6 +109,6 @@
 |-
 | [[0xEA5118B0|0xEA5118B0]] || _SWB || &nbsp; || Effect file
 |-
-| [[0xEAA32ADD|0xEAA32ADD]] || &nbsp; || &nbsp; || &nbsp;
+| [[0xEAA32ADD|0xEAA32ADD]] || UNKN || &nbsp; || &nbsp;
 |-
 | [[0xFD04E3BE|0xFD04E3BE]] || &nbsp; || &nbsp; || &nbsp;
