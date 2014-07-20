@@ -35,29 +35,43 @@
  } 
 </pre>
 
-=Control Characters=
+##Control Characters
 
-There are 4 types of control characters. These are used with different restrictions on how many characters that can be read and from how far behind these can be read. The following conventions are used to describe them:
+<p>There are 4 types of control characters. These are used with different restrictions on how many characters that can be read and from how far behind these can be read. The following conventions are used to describe them:</p>
 
-;CC length
-:Length of control character.
-;Num plain text
-:Number of characters immediately after the control character that should be read and appended to output.
-;Num to copy
-:Number of chars that should be copied from somewhere in the already decoded output and added to the end of the output.
-;Copy offset
-:Where to start reading characters when copying from somewhere in the already decoded output.
-:This is given as an offset from the current end of the output buffer, i.e. an offset of 0 means that you should copy the last character in the output and append it to the output. And offset of 1 means that you should copy the second-to-last character.
-;byte0
-:first byte of control character.
-;Bits
-:Bits of the control character.
-:*p - num plain text
-:*c - num to copy
-:*o - copy offset
-:*i - identifier.
+<strong>CC length</strong><br>
+<ul>
+<li>Length of control character.</li>
+</ul>
+<strong>Num plain text</strong><br>
+<ul>
+<li>Number of characters immediately after the control character that should be read and appended to output.</li>
+</ul>
+<strong>Num to copy</strong>
+<ul>
+<li>Number of chars that should be copied from somewhere in the already decoded output and added to the end of the output.</li>
+</ul>
+<strong>Copy offset</strong>
+<ul>
+<li>Where to start reading characters when copying from somewhere in the already decoded output.</li>
+<li>This is given as an offset from the current end of the output buffer, i.e. an offset of 0 means that you should copy the last character in the output and append it to the output. And offset of 1 means that you should copy the second-to-last character.</li>
+</ul>
+<strong>byte0</strong>
+<ul>
+<li>first byte of control character.</li>
+</ul>
+<strong>Bits</strong>
+<ul>
+<li>Bits of the control character.</li>
+<ul>
+<li>p - num plain text</li>
+<li>c - num to copy</li>
+<li>o - copy offset</li>
+<li> - identifier.</li>
+</ul>
+</ul>
 
-Note: It can sometimes be confusing when a control character states that you should copy for example 10 characters 5 steps from the end of the output. Clearly, you cannot read more than 5 characters before you reach the end of the buffer. The solution is to read and write one character at the time. Each time you read a character you copy it to the end thereby increasing the size of the output. By doing this, even offset 0 is possible and would result in duplicating the last character a number of times. This is utilized by the compression to recreate repeating text, for example bars of repeating dashes.
+<p>Note: It can sometimes be confusing when a control character states that you should copy for example 10 characters 5 steps from the end of the output. Clearly, you cannot read more than 5 characters before you reach the end of the buffer. The solution is to read and write one character at the time. Each time you read a character you copy it to the end thereby increasing the size of the output. By doing this, even offset 0 is possible and would result in duplicating the last character a number of times. This is utilized by the compression to recreate repeating text, for example bars of repeating dashes.</p>
 
 ==0x00 - 0x7F==
 
