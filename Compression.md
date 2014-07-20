@@ -1,29 +1,31 @@
-==Overview==
+##Overview
 
-The Sims 4 uses two different compression algorithm, i.e., the DEFLATE compression and traditional DBPF compression.
+<p>The Sims 4 uses two different compression algorithm, i.e., the DEFLATE compression and traditional DBPF compression.</p>
 
-===DEFLATE Compression===
-The input stream has several header indicating that it uses DEFLATE algorithm. Most common ones are 0x78DA and 0x7801. The latter one uses less effective algorithm. After two bytes, the standard DEFLATE library can handle the rest of the stream.
+###DEFLATE Compression
+<p>The input stream has several header indicating that it uses DEFLATE algorithm. Most common ones are 0x78DA and 0x7801. The latter one uses less effective algorithm. After two bytes, the standard DEFLATE library can handle the rest of the stream.</p>
 
-NOTE: The compression flag of each entry index has nothing to do with the type of compression. You should read the first two bytes and tell the library which one to use.
+<p>NOTE: The compression flag of each entry index has nothing to do with the type of compression. You should read the first two bytes and tell the library which one to use.</p>
 
-===Traditional DBPF Compression===
-The idea behind the compression is to reuse previously decoded strings. For example, if the word "heureka" occurs twice in a file, the second occurrence would be encoded by pointing to the first, thus lowering the size of the file. 
-The compression is done by defining control characters that tell three things: 
-#How many characters of plain text that follow should be appended to the output. 
-#How many characters should be read from the already decoded text (and appended to the output) 
-#Where to read the characters from in the already decoded text. 
+###Traditional DBPF Compression
+<p>The idea behind the compression is to reuse previously decoded strings. For example, if the word "heureka" occurs twice in a file, the second occurrence would be encoded by pointing to the first, thus lowering the size of the file.</p>
+<p>The compression is done by defining control characters that tell three things: </p>
 
-Thus, the algorithm to decompress these files goes like this: 
+1. How many characters of plain text that follow should be appended to the output.
+2. How many characters should be read from the already decoded text (and appended to the output)
+3. Where to read the characters from in the already decoded text. 
 
-Read the header, which is formatted like so:
+<p>Thus, the algorithm to decompress these files goes like this: </p>
 
+<p>Read the header, which is formatted like so:</p>
+<pre>
  Offset 00 - 0xFB
  Offset 01 - Compression type (0x10 | [0x40] | [0x80])
  Offset 02 - Uncompressed Size of file (4 bytes if type contains 0x80, otherwise 3 bytes)
+</pre>
 
-After the header (Offset 5 or 6, depending on the compression type flags) is the start of the actual compressed file data, which is handled like so:
-
+<p>After the header (Offset 5 or 6, depending on the compression type flags) is the start of the actual compressed file data, which is handled like so:</p>
+<pre>
  { 
  	- Read the next control character. 
  	- Depending on the control character, read 0-3 more bytes that are a part of the control character.
@@ -31,6 +33,7 @@ After the header (Offset 5 or 6, depending on the compression type flags) is the
  	- Read 0-''n'' characters from source and append them to the output. (''n'' being the "how many" data from above)
  	- Copy 0-''n'' characters from somewhere in the output to the end of the output. (''n'' in this case is the 
  } 
+</pre>
 
 =Control Characters=
 
