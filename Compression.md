@@ -39,11 +39,11 @@
 
 <p>There are 4 types of control characters. These are used with different restrictions on how many characters that can be read and from how far behind these can be read. The following conventions are used to describe them:</p>
 
-<strong>CC length</strong><br>
+<strong>CC length</strong>
 <ul>
 <li>Length of control character.</li>
 </ul>
-<strong>Num plain text</strong><br>
+<strong>Num plain text</strong>
 <ul>
 <li>Number of characters immediately after the control character that should be read and appended to output.</li>
 </ul>
@@ -73,76 +73,88 @@
 
 <p>Note: It can sometimes be confusing when a control character states that you should copy for example 10 characters 5 steps from the end of the output. Clearly, you cannot read more than 5 characters before you reach the end of the buffer. The solution is to read and write one character at the time. Each time you read a character you copy it to the end thereby increasing the size of the output. By doing this, even offset 0 is possible and would result in duplicating the last character a number of times. This is utilized by the compression to recreate repeating text, for example bars of repeating dashes.</p>
 
-==0x00 - 0x7F==
+##0x00 - 0x7F
 
+<pre>
  CC length: 2 bytes
  Num plain text: byte0 & 0x03
- Num to copy: ( (byte0 & 0x1C) > > 2) + 3
- Copy offset: ( (byte0 & 0x60) < < 3) + byte1 + 1
+ Num to copy: ( (byte0 & 0x1C) &gt; &gt; 2) + 3
+ Copy offset: ( (byte0 & 0x60) &lt; &lt; 3) + byte1 + 1
+</pre>
 
+<pre>
  Bits: 0oocccpp oooooooo
  Num plain text limit: 0-3
  Num to copy limit: 3-11
  Maximum Offset: 1023
+</pre>
 
+##0x80 - 0xBF
 
-==0x80 - 0xBF==
-
+<pre>
  CC length: 3 bytes
- Num plain text: ((byte1 & 0xC0) > > 6 ) & 0x03
+ Num plain text: ((byte1 & 0xC0) &gt; &gt; 6 ) & 0x03
  Num to copy: (byte0 & 0x3F) + 4
- Copy offset: ( (byte1 & 0x3F) < < 8 ) + byte2 + 1
-
+ Copy offset: ( (byte1 & 0x3F) &lt; &lt; 8 ) + byte2 + 1
+</pre>
+<pre>
  Bits: 10cccccc ppoooooo oooooooo
  Num plain text limit: 0-3
  Num to copy limit: 4-67
  Maximum Offset: 16383
+</pre>
 
+##0xC0 - 0xDF
 
-==0xC0 - 0xDF==
-
+<pre>
  CC length: 4 bytes
  Num plain text: byte0 & 0x03
- Num to copy: ( (byte0 & 0x0C) < < 6 )  + byte3 + 5
- Copy offset: ((byte0 & 0x10) < < 12 ) + (byte1 < < 8 ) + byte2 + 1
+ Num to copy: ( (byte0 & 0x0C) &lt; &lt; 6 )  + byte3 + 5
+ Copy offset: ((byte0 & 0x10) &lt; &lt; 12 ) + (byte1 &lt; &lt; 8 ) + byte2 + 1
+</pre>
 
+<pre>
  Bits: 110occpp oooooooo oooooooo cccccccc
  Num plain text limit: 0-3
  Num to copy limit: 5-1028
  Maximum Offset: 131071
+</pre>
 
-==0xE0 - 0xFB==
-This is the simplest form of control character. The only thing it does is tell how many plain text characters follow. The formula for this is: (C - 0xDF) * 4. Thus a value of 0xE0 means that you should read 4 characters of plain text and append to the output.
-
+##0xE0 - 0xFB
+<p>This is the simplest form of control character. The only thing it does is tell how many plain text characters follow. <br>The formula for this is: (C - 0xDF) * 4.<br> Thus a value of 0xE0 means that you should read 4 characters of plain text and append to the output.</p>
+<pre>
  CC length: 1 byte 
- Num plain text: ((byte0 & 0x1F) < < 2 ) + 4
+ Num plain text: ((byte0 & 0x1F) &lt; &lt; 2 ) + 4
  Num to copy: 0 
- Copy offset: - 
-
+ Copy offset: -  
+</pre>
+<pre>
  Bits: 111ppppp 
  Num plain text limit: 4-112 (Multiples of 4)
  Num to copy limit: 0 
  Maximum Offset: - 
+</pre>
 
-==0xFC - 0xFF==
-
+##0xFC - 0xFF
+<pre>
  CC length: 1 byte 
  Num plain text: (byte0 & 0x03)
  Num to copy: 0 
  Copy offset: - 
-
+</pre>
+<pre>
  Bits: 111ppppp 
  Num plain text limit: 3
  Num to copy limit: 0 
- Maximum Offset: - 
+ Maximum Offset: -
+</pre>
 
-Compressed data MUST end with a code in the range 0xFC to 0xFF.  If the data is an exact fit to the size, 0xFC can be used as a null code.  While community tools properly handle data without the ending byte, Sims 3 will happily keep reading until it encounters it, usually resulting in a crash.
+<p>Compressed data MUST end with a code in the range 0xFC to 0xFF.  If the data is an exact fit to the size, 0xFC can be used as a null code.  While community tools properly handle data without the ending byte, Sims 3 will keep reading until it encounters it, usually resulting in a crash.</p>
 
-=Compression Types=
+#Compression Types
 
-In addition to compression tagged as 0x10FB, there are other values that can be orred into the 0x10 byte.
-
-* 0x40 : Sims 3 seems to have two compression and decompression routines.  The coding is identical between them, however data tagged with 0x40 only uses a subset of the available codes, and limits the window to a much smaller size than would otherwise be possible.  If data is written that goes beyond these limits, it will crash Sims 3. (Q: What codes are restricted?  What window size is allowed?)
-* 0x80 : If the uncompressed data is longer than 16mb, the size won't fit in the normal 3 bytes in the header.  Adding 0x80 in to the compression type increases the uncompressed size field to 4 bytes.
-
-
+<p>In addition to compression tagged as 0x10FB, there are other values that can be orred into the 0x10 byte.</p>
+<ul>
+<li>0x40 : Sims 3 seems to have two compression and decompression routines.  The coding is identical between them, however data tagged with 0x40 only uses a subset of the available codes, and limits the window to a much smaller size than would otherwise be possible.  If data is written that goes beyond these limits, it will crash Sims 3. (Q: What codes are restricted?  What window size is allowed?)</li>
+<li>0x80 : If the uncompressed data is longer than 16mb, the size won't fit in the normal 3 bytes in the header.  Adding 0x80 in to the compression type increases the uncompressed size field to 4 bytes.</li>
+</ul>
