@@ -1,4 +1,4 @@
-#0x8EAF13DE
+#_RIG
 This is the format for the skeleton/rig of every object in the game.
 
 ##Format
