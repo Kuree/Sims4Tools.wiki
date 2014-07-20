@@ -1,13 +1,13 @@
-##Overview
+#Overview
 
 <p>The Sims 4 uses two different compression algorithm, i.e., the DEFLATE compression and traditional DBPF compression.</p>
 
-###DEFLATE Compression
+##DEFLATE Compression
 <p>The input stream has several header indicating that it uses DEFLATE algorithm. Most common ones are 0x78DA and 0x7801. The latter one uses less effective algorithm. After two bytes, the standard DEFLATE library can handle the rest of the stream.</p>
 
 <p>NOTE: The compression flag of each entry index has nothing to do with the type of compression. You should read the first two bytes and tell the library which one to use.</p>
 
-###Traditional DBPF Compression
+##Traditional DBPF Compression
 <p>The idea behind the compression is to reuse previously decoded strings. For example, if the word "heureka" occurs twice in a file, the second occurrence would be encoded by pointing to the first, thus lowering the size of the file.</p>
 <p>The compression is done by defining control characters that tell three things: </p>
 
@@ -35,7 +35,7 @@
  } 
 </pre>
 
-##Control Characters
+###Control Characters
 
 <p>There are 4 types of control characters. These are used with different restrictions on how many characters that can be read and from how far behind these can be read. The following conventions are used to describe them:</p>
 
@@ -73,7 +73,7 @@
 
 <p>Note: It can sometimes be confusing when a control character states that you should copy for example 10 characters 5 steps from the end of the output. Clearly, you cannot read more than 5 characters before you reach the end of the buffer. The solution is to read and write one character at the time. Each time you read a character you copy it to the end thereby increasing the size of the output. By doing this, even offset 0 is possible and would result in duplicating the last character a number of times. This is utilized by the compression to recreate repeating text, for example bars of repeating dashes.</p>
 
-##0x00 - 0x7F
+###0x00 - 0x7F
 
 <pre>
  CC length: 2 bytes
@@ -89,7 +89,7 @@
  Maximum Offset: 1023
 </pre>
 
-##0x80 - 0xBF
+###0x80 - 0xBF
 
 <pre>
  CC length: 3 bytes
@@ -104,7 +104,7 @@
  Maximum Offset: 16383
 </pre>
 
-##0xC0 - 0xDF
+###0xC0 - 0xDF
 
 <pre>
  CC length: 4 bytes
@@ -120,7 +120,7 @@
  Maximum Offset: 131071
 </pre>
 
-##0xE0 - 0xFB
+###0xE0 - 0xFB
 <p>This is the simplest form of control character. The only thing it does is tell how many plain text characters follow. <br>The formula for this is: (C - 0xDF) * 4.<br> Thus a value of 0xE0 means that you should read 4 characters of plain text and append to the output.</p>
 <pre>
  CC length: 1 byte 
@@ -135,7 +135,7 @@
  Maximum Offset: - 
 </pre>
 
-##0xFC - 0xFF
+###0xFC - 0xFF
 <pre>
  CC length: 1 byte 
  Num plain text: (byte0 & 0x03)
@@ -151,7 +151,7 @@
 
 <p>Compressed data MUST end with a code in the range 0xFC to 0xFF.  If the data is an exact fit to the size, 0xFC can be used as a null code.  While community tools properly handle data without the ending byte, Sims 3 will keep reading until it encounters it, usually resulting in a crash.</p>
 
-#Compression Types
+###Compression Types
 
 <p>In addition to compression tagged as 0x10FB, there are other values that can be orred into the 0x10 byte.</p>
 <ul>
