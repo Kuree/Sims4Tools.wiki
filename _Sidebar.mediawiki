@@ -4,9 +4,7 @@
 
 <a href="https://gitter.im/Sims4Group/Sims4Tools"> Sims4Group Chat</a>
 
-<a href= "C:\Users\aru\Documents\GitHub\Sims4Group.github.io\index.html">Sims4Group Webpage</a>
-
-<a href="https://www.google.co.uk/search?q=toilets&rlz=1C1SKPC_enGB378GB525&es_sm=122&source=lnms&tbm=isch&sa=X&ei=gj7CU8eIDrOI7Abx6IFQ&ved=0CAgQ_AUoAQ&biw=1317&bih=1016&dpr=0.9"> Toilets</a>
+<a href= "https://sims4group.github.io/">Sims4Group Webpage</a>
 
 
 
