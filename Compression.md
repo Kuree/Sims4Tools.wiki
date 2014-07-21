@@ -3,7 +3,7 @@
 <p>The Sims 4 uses two different compression algorithm, i.e., the DEFLATE compression and traditional DBPF compression.</p>
 
 ##DEFLATE Compression
-<p>The input stream has several header indicating that it uses DEFLATE algorithm. Most common ones are 0x78DA and 0x7801. The latter one uses less effective algorithm. After two bytes, the standard DEFLATE library can handle the rest of the stream.</p>
+<p>The input stream has several headers that indicate it is using the DEFLATE algorithm. The most common ones are 0x78DA and 0x7801. The latter one is less effective. After two bytes, the standard DEFLATE library can handle the rest of the stream.</p>
 
 <p>NOTE: The compression flag of each entry index has nothing to do with the type of compression. You should read the first two bytes and tell the library which one to use.</p>
 
