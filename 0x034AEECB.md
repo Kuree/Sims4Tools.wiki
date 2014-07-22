@@ -37,6 +37,18 @@ For Count3
 		
 
 BYTE[10] More indices into tgilist
+   --Decode Notes:  On Clothing Items:
+  OFFSET : TGI Type pointed to
+      00 : 0x015A1849 GEOM
+      01 : NULL
+      02 : NULL
+      03 : 0x3453CF95 RLE2 Texture
+      04 : 0x3453CF95 RLE2 Bumpmap??
+      05 : NULL
+      06 : 0xAC16FBEC UNKN List of GEOMs
+      07 : NULL
+      08 : NULL
+      09 : 0xBA856C78 RLES Specular??
 
 BYTE Count of TGIs in the TGIlist
 For Count of TGIs
