@@ -11,6 +11,13 @@ For byte[]
 FLOAT catalog priority
 
 BYTE[23]
+--Decode Notes:  On Hair / Eyebrows:
+  First byte of this section describes the color palette the item shows up under 
+  (Black = 0x05, DarkBrown = 0x0a, Brown = 0x0f, Red = 0x11, Auburn = 0x14,
+   Orange = 0x19, Blonde = 0x1e, Dirty Blonde = 0x23, Platinum = 0x28,
+   White = 0x2d, Gray = 0x32, Purple Pastel = 0x37, Hot Pink = 0x3c,
+   Dark Blue = 0x46, Turquoise = 0x4b, green = 0x50, Brown Salt and Pepper = 0x55,
+   Black Salt and Pepper = 0x5a)
 
 DWORD Count1
 For Count1
