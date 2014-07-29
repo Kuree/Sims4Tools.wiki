@@ -24,12 +24,14 @@ BYTE[18]
 
 DWORD Count1
 For Count1
-	DWORD
+	DWORD   // color codes for swatch
 	
+BYTE
+BYTE index into TGI list for swatch
 DWORD[3]
 BYTE
 DWORD[3]
-WORD
+
 
 BYTE Count2
 For Count2
