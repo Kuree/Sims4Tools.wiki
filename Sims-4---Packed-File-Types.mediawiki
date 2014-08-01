@@ -43,7 +43,7 @@
 |-
 | [[0x25796DCA|0x25796DCA]] || &nbsp; || &nbsp; || Fonts
 |-
-| [[0x26978421|0x26978421]] || &nbsp; || &nbsp; || &nbsp;
+| [[0x26978421|0x26978421]] || &nbsp; || cur || Cursor file used in game;
 |-
 | [[0x276CA4B9|0x276CA4B9]] || &nbsp; || &nbsp; || Fonts Symbols
 |-
