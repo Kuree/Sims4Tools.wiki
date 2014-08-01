@@ -43,7 +43,7 @@
 |-
 | [[0x25796DCA|0x25796DCA]] || &nbsp; || &nbsp; || Fonts
 |-
-| [[0x26978421|0x26978421]] || &nbsp; || cur || Cursor file used in game;
+| [[0x26978421|0x26978421]] || &nbsp; || cur || Cursor file used in game
 |-
 | [[0x276CA4B9|0x276CA4B9]] || &nbsp; || &nbsp; || Fonts Symbols
 |-
@@ -67,7 +67,7 @@
 |-
 | [[0x6B20C4F3|0x6B20C4F3]] || CLIP || animation || Animations
 |-
-| [[0x71BDB8A2|0x71BDB8A2]] || &nbsp; || &nbsp; || &nbsp;
+| [[0x71BDB8A2|0x71BDB8A2]] || &nbsp; || &nbsp; || Fashion style preset.
 |-
 | [[0x8B18FF6E|0x8B18FF6E]] || &nbsp; || &nbsp; || &nbsp;
 |-
