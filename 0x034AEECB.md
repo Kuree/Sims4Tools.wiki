@@ -17,9 +17,10 @@ BYTE ColorCode    -- only seems accurate under hair type objects
    Dark Blue = 0x46, Turquoise = 0x4b, green = 0x50, Brown Salt and Pepper = 0x55,
    Black Salt and Pepper = 0x5a)
 
+BYTE
 DWORD Outfit Group  -- All CASP items with the same number show up on the same thumbnail
 
-BYTE[18]
+BYTE[17]
 
 
 DWORD Count1
