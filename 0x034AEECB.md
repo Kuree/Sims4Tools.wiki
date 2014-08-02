@@ -25,7 +25,7 @@ BYTE[17]
 
 DWORD Count1
 For Count1
-	DWORD   // color codes for swatch
+	DWORD  
 	
 BYTE
 BYTE index into TGI list for swatch
@@ -36,7 +36,7 @@ DWORD[3]
 
 BYTE Count2
 For Count2
-	DWORD
+	DWORD   // color codes for swatch
 	
 DWORD[2]
 
