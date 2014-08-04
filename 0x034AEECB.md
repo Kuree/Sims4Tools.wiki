@@ -69,3 +69,7 @@ For Count of TGIs
 	DWORD Group
 	DWORD Type
 </pre>
+
+
+Note:
+Gender is in unkown3 offset 0x16  Male = 10, Female = 20, Unisex = 30
