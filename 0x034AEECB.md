@@ -25,7 +25,7 @@ BYTE[17]
 
 DWORD Count1
 For Count1
-	WORD   Flag Category  [[CASP Flags]]
+	WORD   Flag Category   [CASP Flags](https://github.com/Sims4Group/Sims4Tools/wiki/CASP-Flags)
         WORD   Flag Value 
 	
 BYTE
