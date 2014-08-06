@@ -1,4 +1,6 @@
 #CASP
+
+The CASP Flags section below is documented further here [CASP Flags](https://github.com/Sims4Group/Sims4Tools/wiki/CASP-Flags)
 <pre>
 DWORD version
 DWORD offset bytes to tgilist count (position + 8)
@@ -25,7 +27,7 @@ BYTE[17]
 
 DWORD Count1
 For Count1
-	WORD   Flag Category   [CASP Flags](https://github.com/Sims4Group/Sims4Tools/wiki/CASP-Flags)
+	WORD   Flag Category   
         WORD   Flag Value 
 	
 BYTE
