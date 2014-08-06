@@ -25,7 +25,8 @@ BYTE[17]
 
 DWORD Count1
 For Count1
-	DWORD  
+	WORD   Flag Category  [[CASP Flags]]
+        WORD   Flag Value 
 	
 BYTE
 BYTE index into TGI list for swatch
