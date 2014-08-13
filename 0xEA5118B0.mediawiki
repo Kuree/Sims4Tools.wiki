@@ -24,11 +24,11 @@ Format Facts:
 All data is in Big Endian order unless otherwise noted(most floats).  This spec is very primitive and needs work.
 
  WORD	Version
- [[0xEA5118B0#Effect_Sections|Effect Sections]] 		
- [[0xEA5118B0#Resource_Sections|Resource Sections]] 				
- [[0xEA5118B0#VisualEffect_Section|VisualEffect Section]]
- [[0xEA5118B0#VisualEffect_IDs|VisualEffect IDs]]
- [[0xEA5118B0#VisualEffect_Names|VisualEffect Names]]
+ [0xEA5118B0#Effect_Sections Effect Sections] 		
+ [0xEA5118B0#Resource_Sections Resource Sections] 				
+ [0xEA5118B0#VisualEffect_Section VisualEffect Section]
+ [0xEA5118B0#VisualEffect_IDs VisualEffect IDs]
+ [0xEA5118B0#VisualEffect_Names VisualEffect Names]
 
 ===Effect Sections===
 ====Format====
