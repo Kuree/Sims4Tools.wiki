@@ -24,11 +24,11 @@ Format Facts:
 All data is in Big Endian order unless otherwise noted(most floats).  This spec is very primitive and needs work.
 
  WORD	Version
- [[#Effect_Sections|Effect Sections]] 		
- [[#Resource_Sections|Resource Sections]] 				
- [[#VisualEffect_Section|VisualEffect Section]]
- [[#VisualEffect_IDs|VisualEffect IDs]]
- [[#VisualEffect_Names|VisualEffect Names]]
+ [[0xEA5118B0#Effect_Sections|Effect Sections]] 		
+ [[0xEA5118B0#Resource_Sections|Resource Sections]] 				
+ [[0xEA5118B0#VisualEffect_Section|VisualEffect Section]]
+ [[0xEA5118B0#VisualEffect_IDs|VisualEffect IDs]]
+ [[0xEA5118B0#VisualEffect_Names|VisualEffect Names]]
 
 ===Effect Sections===
 ====Format====
@@ -46,10 +46,10 @@ All data is in Big Endian order unless otherwise noted(most floats).  This spec 
 ! 
 |-
 | 0x0001
-| [[#Particle_Effect| Particle Effect]]
+| [[#Particle_Effect | Particle Effect]]
 |-
 | 0x0002
-| [[#Metaparticle_Effect  | Metaparticle Effect]]
+| [[#Metaparticle_Effect | Metaparticle Effect]]
 |-
 | 0x0003
 | [[#Decal_Effect | Decal Effect]]
@@ -151,7 +151,7 @@ All data is in Big Endian order unless otherwise noted(most floats).  This spec 
  FLOAT Blue  //Little Endian; 0 - 1
  
  //Resource reference block
- QWORD  IID<sub>64</sub> of a an image([[Sims_4:0x00B2D882|DDS]]), model([[Sims_4:0x736884F1|VPXY]]), or material(see [[#Materials|Material Section]] below)
+ QWORD  IID<sub>64</sub> of a an image([[0x00B2D882|DDS]]), model([[0x736884F1|VPXY]]), or material(see [[#Materials|Material Section]] below)
  BYTE   Format
  BYTE   DrawMode
  if ((DrawMode & 0x80) == 0x80) DWORD 
