@@ -1,5 +1,5 @@
 #0xAC16FBEC
-This unknown type, which could fill a similar role to TS3's FACE resource, holds references to several GEOMs.
+From what I know, it references different LOD level of GEOMs and very likely the hat-cut mesh.
 
 <pre>
  DWORD * 5 Header type info
