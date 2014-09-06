@@ -33,6 +33,8 @@
 |-
 | [[0x067CAA11|0x067CAA11]] || BGEO || blendgeom || &nbsp;
 |-
+| [[0x0C772E27|0x0C772E27]] || XML || || &nbsp;
+|-
 | [[0x105205BA|0x105205BA]] || &nbsp; || &nbsp; || &nbsp;
 |-
 | [[0x1A8506C5|0x1A8506C5]] || XML || xml || ModalMusicWrappings
@@ -62,6 +64,8 @@
 | [[0x545AC67A|0x545AC67A]] || DATA || data|| Unknown
 |-
 | [[0x5B282D45|0x5B282D45]] || PNG || png|| Thumbnails
+|-
+| [[0x6017E896|0x6017E896]] || XML || xml || 
 |-
 | [[0x62ECC59A|0x62ECC59A]] || _GFX || gfx || GFX Files
 |-
