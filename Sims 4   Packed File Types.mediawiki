@@ -33,7 +33,7 @@
 |-
 | [[0x067CAA11|0x067CAA11]] || BGEO || blendgeom || &nbsp;
 |-
-| [[0x0C772E27|0x0C772E27]] || _XML || || &nbsp;
+| [[0x0C772E27|0x0C772E27]] || LOOT || xml || rewards and penalties for interaction success and failure
 |-
 | [[0x105205BA|0x105205BA]] || &nbsp; || &nbsp; || &nbsp;
 |-
