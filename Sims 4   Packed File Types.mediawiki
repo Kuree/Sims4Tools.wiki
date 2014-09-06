@@ -21,7 +21,7 @@
 |-
 | [[0x02D5DF13|0x02D5DF13]] || JAZZ || xml || Swing resource (animation state machines)
 |-
-| [[0x0333406C|0x0333406C]] || XML || xml || Font configuration
+| [[0x0333406C|0x0333406C]] || _XML || xml || Font configuration
 |-
 | [[0x034AEECB|0x034AEECB]] || CASP || caspart || CAS Part Data
 |-
@@ -33,13 +33,13 @@
 |-
 | [[0x067CAA11|0x067CAA11]] || BGEO || blendgeom || &nbsp;
 |-
-| [[0x0C772E27|0x0C772E27]] || XML || || &nbsp;
+| [[0x0C772E27|0x0C772E27]] || _XML || || &nbsp;
 |-
 | [[0x105205BA|0x105205BA]] || &nbsp; || &nbsp; || &nbsp;
 |-
-| [[0x1A8506C5|0x1A8506C5]] || XML || xml || ModalMusicWrappings
+| [[0x1A8506C5|0x1A8506C5]] || _XML || xml || ModalMusicWrappings
 |-
-| [[0x1B25A024|0x1B25A024]] || XML || xml || Sound properties
+| [[0x1B25A024|0x1B25A024]] || _XML || xml || Sound properties
 |-
 | [[0x220557DA|0x220557DA]] || STBL || stbl|| String table
 |-
@@ -51,21 +51,21 @@
 |-
 | [[0x2A8A5E22|0x2A8A5E22]] || &nbsp; || &nbsp;  || Still unknown
 |-
-| [[0x2F7D0004|0x2F7D0004]] || PNG || png || Look like background blends
+| [[0x2F7D0004|0x2F7D0004]] || _PNG || png || Look like background blends
 |-
 | [[0x3453CF95|0x3453CF95]] || DDS || DDS || DDS DXT5 RLE Image
 |-
-| [[0x376840D7|0x376840D7]] || AVI || Video || Starts with 'SCH1'
+| [[0x376840D7|0x376840D7]] || _AVI || Video || Starts with 'SCH1'
 |-
-| [[0x3C1AF1F2|0x3C1AF1F2]] || PNG || png || Used for thumbnails
+| [[0x3C1AF1F2|0x3C1AF1F2]] || _PNG || png || Used for thumbnails
 |-
-| [[0x4115F9D5|0x4115F9D5]] || XML || xml || Various sound configs
+| [[0x4115F9D5|0x4115F9D5]] || _XML || xml || Various sound configs
 |-
 | [[0x545AC67A|0x545AC67A]] || DATA || data|| Unknown
 |-
-| [[0x5B282D45|0x5B282D45]] || PNG || png|| Thumbnails
+| [[0x5B282D45|0x5B282D45]] || _PNG || png|| Thumbnails
 |-
-| [[0x6017E896|0x6017E896]] || XML || xml || 
+| [[0x6017E896|0x6017E896]] || _XML || xml || 
 |-
 | [[0x62ECC59A|0x62ECC59A]] || _GFX || gfx || GFX Files
 |-
@@ -77,15 +77,15 @@
 |-
 | [[0x8EAF13DE|0x8EAF13DE]] || _RIG  || skeleton || &nbsp;
 |-
-| [[0x99D98089|0x99D98089]] || XML || xml || Button UI event mapping
+| [[0x99D98089|0x99D98089]] || _XML || xml || Button UI event mapping
 |-
 | [[0x9AFE47F5|0x9AFE47F5]] || &nbsp; || xml || This file defines how to play locomotion animation on sims.
 |-
-| [[0x9C925813|0x9C925813]] || PNG || png || Thumbnails
+| [[0x9C925813|0x9C925813]] || _PNG || png || Thumbnails
 |-
 | [[0x9D1AB874|0x9D1AB874]] || &nbsp; || &nbsp; || &nbsp;
 |-
-| [[0xA576C2E7|0xA576C2E7]] || XML || xml || sound? some kind of config anyway...
+| [[0xA576C2E7|0xA576C2E7]] || _XML || xml || sound? some kind of config anyway...
 |-
 | [[0xAC16FBEC|0xAC16FBEC]] || &nbsp; || &nbsp; || References several GEOM resources
 |-
@@ -99,19 +99,19 @@
 |-
 | [[0xC0DB5AE7|0xC0DB5AE7]] || &nbsp; || &nbsp; || I am sure this is some type of VPXY but not as we know it - Inge
 |-
-| [[0xC202C770|0xC202C770]] ||  XML || xml || Music Data File
+| [[0xC202C770|0xC202C770]] || _XML || xml || Music Data File
 |-
-| [[0xC582D2FB|0xC582D2FB]] || XML || xml || XML File
+| [[0xC582D2FB|0xC582D2FB]] || _XML || xml || XML File
 |-
 | [[0xC5F6763E|0xC5F6763E]] || &nbsp; || &nbsp; || &nbsp;
 |-
-| [[0xCD9DE247|0xCD9DE247]] || PNG || png || Thumbnails
+| [[0xCD9DE247|0xCD9DE247]] || _PNG || png || Thumbnails
 |-
 | [[0xD382BF57|0xD382BF57]] || FTPT || scene || &nbsp;
 |-
 | [[0xDB43E069|0xDB43E069]] || UNKN || &nbsp; || &nbsp;
 |-
-| [[0xE231B3D8|0xE231B3D8]] || XML || xml || ObjectModifiers
+| [[0xE231B3D8|0xE231B3D8]] || _XML || xml || ObjectModifiers
 |-
 | [[0xEA5118B0|0xEA5118B0]] || _SWB || &nbsp; || Effect file
 |-
