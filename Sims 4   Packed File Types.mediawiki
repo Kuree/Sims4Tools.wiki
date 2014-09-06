@@ -67,7 +67,7 @@
 |-
 | [[0x5B282D45|0x5B282D45]] || _PNG || png|| Thumbnails
 |-
-| [[0x6017E896|0x6017E896]] || _XML || xml || 
+| [[0x6017E896|0x6017E896]] || BUFF || xml || Buff definition xml
 |-
 | [[0x62ECC59A|0x62ECC59A]] || _GFX || gfx || GFX Files
 |-
