@@ -53,7 +53,7 @@
 |-
 | [[0x2F7D0004|0x2F7D0004]] || _PNG || png || Look like background blends
 |-
-| [[0x319E4F1D|0x319E4F1D]] || COBJ ||  || Object catalog resource
+| [[0x319E4F1D|0x319E4F1D]] || COBJ ||  &nbsp;  || Object catalog resource
 |-
 | [[0x3453CF95|0x3453CF95]] || DDS || DDS || DDS DXT5 RLE Image
 |-
