@@ -91,6 +91,8 @@
 |-
 | [[0xB3C438F0|0xB3C438F0]] || &nbsp; || &nbsp; || saved sim data?
 |-
+| [[0xB61DE6B4|0xB61DE6B4]] || _XML || xml || 
+|-
 | [[0xB6C8B6A0|0xB6C8B6A0]] || _IMG || dds || DDS Image (overlays?)
 |-
 | [[0xBA856C78|0xBA856C78]] || _IMG || dds || DDS DXT5 RLES
@@ -105,6 +107,8 @@
 |-
 | [[0xC5F6763E|0xC5F6763E]] || &nbsp; || &nbsp; || &nbsp;
 |-
+| [[0xCB5FDDC7|0xCB5FDDC7]] || _XML || xml || 
+|-
 | [[0xCD9DE247|0xCD9DE247]] || _PNG || png || Thumbnails
 |-
 | [[0xD382BF57|0xD382BF57]] || FTPT || scene || &nbsp;
@@ -112,6 +116,8 @@
 | [[0xDB43E069|0xDB43E069]] || UNKN || &nbsp; || &nbsp;
 |-
 | [[0xE231B3D8|0xE231B3D8]] || _XML || xml || ObjectModifiers
+|-
+| [[0xE882D22F|0xE882D22F]] || _XML ||xml ||
 |-
 | [[0xEA5118B0|0xEA5118B0]] || _SWB || &nbsp; || Effect file
 |-
