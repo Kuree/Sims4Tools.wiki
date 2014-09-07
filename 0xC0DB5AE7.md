@@ -10,7 +10,8 @@
  String of length Count2
 
  QWORD IID of the "Object Tuning" xml
- 5 (no count field) of
+
+ Repeat (Usually 5 times - no count field)
    DWORD = "04 00 00 00"
    QWORD IID
    DWORD TID
