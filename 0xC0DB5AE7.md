@@ -30,5 +30,8 @@
 </pre>
 
 Entry Types
+<pre>
 BE AE 72 21 SHORT
 94 83 D0 DC FLOAT
+
+</pre>
