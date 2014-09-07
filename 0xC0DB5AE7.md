@@ -45,8 +45,8 @@ F3 AF 85 8A // RSLT entry
 4F AE 06 E2 // _RIG entry
 88 D8 DE CA // TGI entry null ref usually
 9B 03 94 B9 // QWORD Object Tuning (xml) IID
-BC A4 0F 79 // DWORD Description Guid
-86 77 F0 E7 // DWORD Name Guid
+BC A4 0F 79 // STRING Description
+86 77 F0 E7 // STRING Name
 
 
 
