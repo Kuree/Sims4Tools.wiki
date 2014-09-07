@@ -2,8 +2,8 @@
  WORD
  DWORD  position of Entry Ref List
 
- WORD Count 3 of Entry Refs
- For Count3
+ WORD Count of Entry Refs
+ For Count
    DWORD entry type
    DWORD position in resource
 </pre>
