@@ -34,7 +34,21 @@
 
 Entry Types
 <pre>
-BE AE 72 21 SHORT
-94 83 D0 DC FLOAT
+BE AE 72 21 // SHORT unk (probably to do with unlocking or emotions)
+94 83 D0 DC // FLOAT unk (probably to do with unlocking or emotions)
+A4 FA F4 E4 // FLOAT price
+5F A9 D5 EC // STRING "set1 variant blah blah"
+FB 21 E4 E6 // DWORD count of  list of unkn DWORDS
+D8 7A 73 6C // FTPT entry
+C6 AC 20 8D // MODL entry
+F3 AF 85 8A // RSLT entry
+4F AE 06 E2 // _RIG entry
+88 D8 DE CA // TGI entry null ref usually
+9B 03 94 B9 // QWORD Object Tuning (xml) IID
+BC A4 0F 79 // DWORD Description Guid
+86 77 F0 E7 // DWORD Name Guid
+
+
+
 
 </pre>
