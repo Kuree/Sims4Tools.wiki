@@ -1,7 +1,7 @@
 #0xC0DB5AE7
 <pre>
  WORD
- DWORD
+ DWORD  position of Entry Ref List
 
  DWORD Count1
  String of length Count1
@@ -26,7 +26,7 @@
 
  FLOAT Price
  
- WORD Count3
+ WORD Count 3 of Entry Refs
  For Count3
    DWORD entry type
    DWORD position in resource
