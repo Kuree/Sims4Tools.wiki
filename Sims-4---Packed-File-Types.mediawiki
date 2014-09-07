@@ -101,7 +101,7 @@
 |-
 | [[0xBDD82221|0xBDD82221]] || AUEV || auev || String table of UI references
 |-
-| [[0xC0DB5AE7|0xC0DB5AE7]] || &nbsp; || &nbsp; || I am sure this is some type of VPXY but not as we know it - Inge
+| [[0xC0DB5AE7|0xC0DB5AE7]] || OBJD || &nbsp; || Object definition
 |-
 | [[0xC202C770|0xC202C770]] || _XML || xml || Music Data File
 |-
