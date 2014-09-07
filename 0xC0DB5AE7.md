@@ -6,7 +6,7 @@
  String of length Count1
  DWORD Count2
  String of length Count2
- QWORD IID of the "OBJK" xml
+ QWORD IID of the "Object Tuning" xml
  5 (no count field) of
    DWORD = "04 00 00 00"
    QWORD IID
@@ -18,10 +18,17 @@
  For Count2
    DWORD
    
- DWORD
- DWORD
+ DWORD Count of string
+ String
+
+ FLOAT Price
  
  WORD Count3
  For Count3
-   QWORD
+   DWORD entry type
+   DWORD position in resource
 </pre>
+
+Entry Types
+BE AE 72 21 SHORT
+94 83 D0 DC FLOAT
