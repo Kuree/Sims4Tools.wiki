@@ -2,10 +2,13 @@
 <pre>
  WORD
  DWORD
+
  DWORD Count1
  String of length Count1
+
  DWORD Count2
  String of length Count2
+
  QWORD IID of the "Object Tuning" xml
  5 (no count field) of
    DWORD = "04 00 00 00"
