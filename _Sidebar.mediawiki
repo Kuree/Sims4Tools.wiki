@@ -1,9 +1,5 @@
 [[Home]]
 
-<a href="http://www.den.simlogical.com/denforum/chat"> Simlogical Chatte</a>
-
-<a href="https://gitter.im/Sims4Group/Sims4Tools"> Sims4Group Chat</a>
-
 <a href= "https://sims4group.github.io/">Sims4Group Webpage</a>
 
 
